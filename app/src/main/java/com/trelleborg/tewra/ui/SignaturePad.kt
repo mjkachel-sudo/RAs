@@ -56,7 +56,7 @@ fun SignaturePadDialog(
                             .height(190.dp)
                             .pointerInput(Unit) {
                                 detectDragGestures(
-                                    onDragStart = { start -> strokes = strokes + listOf(start) },
+                                    onDragStart = { start -> strokes = strokes + listOf(listOf(start)) },
                                     onDrag = { change, _ ->
                                         change.consume()
                                         if (strokes.isNotEmpty()) {
